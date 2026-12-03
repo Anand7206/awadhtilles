@@ -874,14 +874,11 @@ a {
 
 .footer-logo-badge {
   display: inline-flex;
-  padding: 8px 14px;
-  border-radius: var(--radius-sm);
-  background-color: var(--white);
   margin-bottom: 12px;
 }
 
 .footer-logo {
-  height: 52px;
+  height: 58px;
   width: auto;
 }
 
