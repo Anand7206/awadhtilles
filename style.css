@@ -194,6 +194,7 @@ a {
 .brand-logo {
   height: 46px;
   width: auto;
+  object-fit: contain;
 }
 
 .header-nav {
@@ -880,6 +881,7 @@ a {
 .footer-logo {
   height: 58px;
   width: auto;
+  object-fit: contain;
 }
 
 .footer-tagline {
